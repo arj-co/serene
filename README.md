@@ -38,7 +38,7 @@ Serene is a mindfulness and meditation web application designed to help users em
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/arj-co/serene
    cd serene
    ```
 
